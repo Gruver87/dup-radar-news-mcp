@@ -8,6 +8,8 @@
 Market digest surface for agents: **1h movers**, **funding extremes** (display-only), **listings board**, **status**.  
 Not a headline scraper. Not a trading bot. **Not financial advice.**
 
+**Beginner?** → [`docs/START_HERE.md`](docs/START_HERE.md)
+
 | Repo | Role |
 |------|------|
 | [`dup-market-radar`](https://github.com/Gruver87/dup-market-radar) | Live snapshot `/api/snapshot` |
