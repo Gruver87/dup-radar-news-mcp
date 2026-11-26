@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/Gruver87">
+    <img src="https://raw.githubusercontent.com/Gruver87/Gruver87/main/assets/card-dup-radar-news-mcp.png" alt="dup-radar-news-mcp — Real-Time Market Digest MCP Server" width="880" />
+  </a>
+</p>
+
 # DUP Radar News MCP
 
 [![ci](https://github.com/Gruver87/dup-radar-news-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Gruver87/dup-radar-news-mcp/actions/workflows/ci.yml)
